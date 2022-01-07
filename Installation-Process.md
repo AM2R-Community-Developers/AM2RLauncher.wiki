@@ -41,3 +41,4 @@ As well as these dependencies to run AM2R:
 5. Click the green `SELECT 1.1` button. Navigate to the folder where you have your AM2R 1.1 copy, and select the zip.
 6. Click the green `INSTALL` button and wait until it is finished.
 
+You can now click the green `PLAY` button in order to launch the latest Community Updates.
