@@ -2,7 +2,7 @@ Welcome to the AM2RLauncher wiki!
 This wiki page is here to explain AM2RLauncher related stuff.
 
 **How do I install the AM2RLauncher?**  
-See [[Installation]]
+See [[Installation Process]]
 
 **Which features does the AM2RLauncher have?**  
 See [[Features]]
