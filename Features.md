@@ -30,10 +30,10 @@ If you have this option disabled, the launcher will use the songs from the origi
 This option does not have any effect for Mods with custom music.  
 
 ## Use high quality music when patching to Android
-Exactly as [[use high quality music when patching to PC||Features#Use high quality music when patching to PC]] but for APK creation.
+Exactly as [[use high quality music when patching to PC||Features#use-high-quality-music-when-patching-to-pc]] but for APK creation.
 
 ## Create game debug logs
-If this is enabled, it will launch a profile with special parameters so debug logs are created, which can be very helpful for troubleshooting. The game logs will be saved in a `logs` subfolder of the profile's save directory. See [[here||Features#Open-profile-save-folder]] for instructions on how to open it. 
+If this is enabled, it will launch a profile with special parameters so debug logs are created, which can be very helpful for troubleshooting. The game logs will be saved in a `logs` subfolder of the profile's save directory. See [[here||Features#open-profile-save-folder]] for instructions on how to open it. 
 If this is disabled, the game will launch as normal.
 
 ## Download source
