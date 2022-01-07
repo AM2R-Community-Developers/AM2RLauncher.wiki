@@ -45,7 +45,7 @@ NOTE: Do **NOT** use this, unless you know what you are doing!
 
 # Mod settings
 ## Add new mod
-See on other wiki page
+See [[Mods#add-new-mods]]
 
 ## Open profile folder
 Opens the folder where the game files of the current folder are located. Useful if you quickly want to open it to i.e. put your own custom music in there.  
@@ -55,7 +55,7 @@ Note for Linux: game files are stored in the .AppImage. TODO on how to extract a
 Opens the folder where the save files of the current folder are located. Useful if you quickly want to back up save files or view log files for a profile.
 
 ## Update Mod 
-See on other wiki page
+See [[Mods#update-a-mod]]
 
 ## Delete Mod
-See on other wiki page
+See [[Mods#delete-a-mod]]
