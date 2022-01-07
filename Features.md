@@ -59,3 +59,10 @@ See [[Mods#update-a-mod]]
 
 ## Delete Mod
 See [[Mods#delete-a-mod]]
+
+# Other
+
+# Change AM2RLauncher data folder
+By setting the `AM2RLAUNCHERDATA` environment variable to another path, you will force the AM2RLauncher to save its files to there instead.  
+You can change it on Windows with `$env:AM2RLAUNCHERDATA="E:\myLauncherData"` in PowerShell or on Linux with `export AM2RLAUNCHERDATA=/myLauncherData`.  
+**Data files are different for each OS, you cannot mix them!**
