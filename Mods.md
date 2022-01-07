@@ -1,6 +1,6 @@
 # Where do I find mods? 
 A community-run repository listing avilable mods for AM2R can be found here:  
-<https://gitlab.com/Miepee/AM2R-Mods>
+<https://gitlab.com/Miepee/AM2R-Mods>  
 The AM2R Community Developers do not take responsibility for any of the third-party mods listed there; this is merely a collection of publicly available mods, not an endorsement.
 
 # Add new mods
