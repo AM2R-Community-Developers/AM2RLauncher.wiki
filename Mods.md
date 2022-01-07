@@ -11,7 +11,7 @@ The AM2R Community Developers do not take responsibility for any of the third-pa
 5. Select the Mod you wanted to install from the dropdown
 6. Click on the green `INSTALL` button and wait for it to finish
 The mod is installed now, you can now launch it by making sure that it's selected as the current profile and clicking on the `PLAY` button.  
-If you want to install a new version of a mod, [update it|Mods#update-a-mod] instead.
+If you want to install a new version of a mod, [[update it|Mods#update-a-mod]] instead.
 
 # Update a mod
 1. Go to the `Mod Settings` tab and select the mod you currently want to update from the `Current profile` dropdown
