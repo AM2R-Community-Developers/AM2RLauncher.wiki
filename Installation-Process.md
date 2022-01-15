@@ -11,7 +11,7 @@ You also have to own a copy of `AM2R 1.1`. It *has* to be 1.1, no other version 
 2. Extract the zip you download to some folder. This is usually done by **right clicking** the zip -> `Extract all`
 3. Navigate to the folder you extracted it to and **double click** the AM2RLauncher
 4. Click the green `DOWNLOAD` button and wait until it finishes downloading the patch files
-5. Click the green `SELECT 1.1` button. Navigate to the folder where you have your AM2R 1.1 copy, and select the zip.
+5. Click the green `SELECT 1.1` button. Navigate to the folder where you have your AM2R 1.1 copy, and select the zip. If you get an error here, look at [[FAQ#im-getting-an-error-code-when-providing-am2r-11]].
 6. Click the green `INSTALL` button and wait until it is finished.
 
 You can now click the green `PLAY` button in order to launch the latest Community Updates.
@@ -38,7 +38,7 @@ As well as these dependencies to run AM2R:
 2. Extract the zip you download to some folder. This is usually done by **right clicking** the zip -> `Extract all`
 3. Navigate to the folder you extracted it to, set `AM2RLauncher.Gtk` to be executable (right click -> properties -> permissions -> check "mark as executable") and then start it by **double click** the AM2RLauncher
 4. Click the green `DOWNLOAD` button and wait until it finishes downloading the patch files
-5. Click the green `SELECT 1.1` button. Navigate to the folder where you have your AM2R 1.1 copy, and select the zip.
+5. Click the green `SELECT 1.1` button. Navigate to the folder where you have your AM2R 1.1 copy, and select the zip. If you get an error here, look at [[FAQ#im-getting-an-error-code-when-providing-am2r-11]].
 6. Click the green `INSTALL` button and wait until it is finished.
 
 You can now click the green `PLAY` button in order to launch the latest Community Updates.
