@@ -8,6 +8,16 @@ Porting the AM2RLauncher to Android is not feasible.
 This is likely your anti-virus interfering with libgit2sharp. Add exceptions to your anti-virus for the AM2RLauncher and its files.  
 If that didn't work, try deleting the PatchData folder and try again.
 
+## I'm getting an error code when providing AM2R 1.1!
+- MissingOrInvalidAM2RExe  
+  The `AM2R.exe` file could not be found in your zip, or it does not match the following MD5 hash: `15253f7a66d6ea3feef004ebbee9b438`
+- MissingOrInvalidD3DX9_43Dll  
+  The `D3DX9_43.dll` file could not be found in your zip, or it does not match the following MD5 hash: `86e39e9161c3d930d93822f1563c280d`
+- MissingOrInvalidDataWin  
+  The `data.win` file could not be found in your zip, or it does not match the following MD5 has: `f2b84fe5ba64cb64e284be1066ca08ee`
+- GameIsInASubfolder  
+  The zip has the game in a subfolder. The structure should be like this: `AM2R_11.zip -> game files` but it's like this instead `AM2R_11.zip -> folder -> game files`
+
 ## I encountered an error, what do I do?
 Ask in the [AM2R Discord Server](https://discord.com/invite/nk7UYPbd5u) or [open an issue](https://github.com/AM2R-Community-Developers/AM2RLauncher/issues). Please state as much information as you can (which OS are you on, what were you doing when it happened, etc.) and provide **a log file**.
 The less information we have, the harder it is for us to solve the issue.
