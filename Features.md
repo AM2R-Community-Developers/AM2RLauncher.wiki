@@ -10,7 +10,7 @@ If you wish to see this page in your webbrowser, simply visit this link: <https:
 
 ## AM2RLauncher language
 You can change the language in which the AM2RLauncher is displayed. The following languages are supported `German`, `English`, `Spanish`, `Italian`, `French`, `Portuguese`, `Russian`, `Japanese`, `Simplified Chinese`.  
-You can change the langauge by going to the `Settings` tab, and selecting your desired language from the language dropdown. A restart of the launcher is necessary in order for a new language to take effetc.  
+You can change the langauge by going to the `Settings` tab, and selecting your desired language from the language dropdown. A restart of the launcher is necessary in order for a new language to take effect.  
 Choosing `System Language` will make the AM2RLauncher follow the language that your system is using.
 
 ## Automatically update AM2R
