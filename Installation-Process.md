@@ -34,6 +34,7 @@ Now make sure that the following dependencies are installed (names may differ de
 As well as these dependencies to run AM2R:
 - 32-bit version of `libpulse`
 - 32-bit version of `openal`
+- 32-bit version of your graphics drivers
 
 Below are some instructions on how to install the dependencies for some distros. For other distros, please refer to your local package manager.
 
@@ -51,7 +52,7 @@ sudo apt update && sudo apt install libc6:i386 libncurses5:i386 libstdc++6:i386
 #### Arch Linux
 On Arch Linux based distributions you can install the above listed dependencies by running this command:  
 (Multilib repositories are required, instructions on how to enable them can be found [here on the ArchWiki](https://wiki.archlinux.org/title/Official_repositories#Enabling_multilib))  
-`sudo pacman -S --needed dotnet-runtime fuse2 gtk3 libappindicator-gtk3 openssl webkit2gtk xdelta3 lib32-openal lib32-libpulse jre-openjdk`
+`sudo pacman -S --needed dotnet-runtime fuse2 gtk3 libappindicator-gtk3 openssl webkit2gtk xdelta3 lib32-mesa lib32-openal lib32-libpulse jre-openjdk`
 
 #### Fedora
 On Fedora based distributions you can install the above listed dependencies by running this command:  
