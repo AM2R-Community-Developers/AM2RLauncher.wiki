@@ -19,7 +19,7 @@ If that didn't work, try deleting the PatchData folder and try again.
   The zip has the game in a subfolder. The structure should be like this: `AM2R_11.zip -> game files` but it's like this instead `AM2R_11.zip -> folder -> game files`
 
 ## I encountered an error, what do I do?
-Ask in the [AM2R Discord Server](https://discord.com/invite/nk7UYPbd5u) or [open an issue](https://github.com/AM2R-Community-Developers/AM2RLauncher/issues). Please state as much information as you can (which OS are you on, what were you doing when it happened, etc.) and provide **a log file**.
+Ask in the [AM2R Discord Server](https://discord.com/invite/nk7UYPbd5u) in the [AM2R Matrix space](https://matrix.to/#/#am2r:matrix.org) (or directly in [#am2r-help:matrix.org](https://matrix.to/#/#am2r-help:matrix.org)) or [open an issue](https://github.com/AM2R-Community-Developers/AM2RLauncher/issues). Please state as much information as you can (which OS are you on, what were you doing when it happened, etc.) and provide **a log file**.
 The less information we have, the harder it is for us to solve the issue.
 
 ## Where does the does the AM2RLauncher store its logs?
