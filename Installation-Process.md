@@ -38,6 +38,14 @@ As well as these dependencies to run AM2R:
 
 Below are some instructions on how to install the dependencies for some distros. For other distros, please refer to your local package manager.
 
+#### Flatpak/Steam Deck
+
+For a universal installation of dependencies (except AM2R 1.1) and the AM2RLauncher on all Linux Distributions, including the Steam Deck, you have the option to install the AM2RLauncher via Flatpak:
+1. Follow the instructions for your Distro to install [Flatpak](https://flatpak.org/setup/) if don't have it installed already. Steam Deck users can skip this step.
+2. Install the [AM2RLauncher Flatpak](https://flathub.org/apps/details/io.github.am2r_community_developers.AM2RLauncher). This may be from the linked site, or your software center, such as `Discover` on the Steam Deck.
+
+After those are done, you can start the AM2RLauncher from your desktop menu and skip to step 4 of [[Installation-Process#installation-of-am2r-distro-independent]]
+
 #### Ubuntu
 On Ubuntu based distributions (such as Mint, Zorin etc.) you can install the above listed dependencies by following these instructions:
 1. [Follow the instructions here to download and install the .NET Core Runtime](https://docs.microsoft.com/dotnet/core/install/linux-ubuntu#supported-distributions)
