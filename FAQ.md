@@ -37,4 +37,5 @@ It's not possible to change where the AM2RLauncher stores its config file.
 - On Windows, it's stored in the same folder as the executable.  
 - On Linux, it's stored in `XDG_DATA_HOME/AM2RLauncher` by default. If `XDG_DATA_HOME` is not set, it will fall back to `~/.local/share`.  
 - On Mac, it's stored in `~/Library/AM2RLauncher`.  
+
 You can change where the Launcher stores its data with the AM2RLAUNCHERDATA environment variable, see [[here|Features#change-am2rlauncher-data-folder]] for more info.
