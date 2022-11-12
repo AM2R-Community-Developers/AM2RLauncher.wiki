@@ -30,6 +30,7 @@ In the `Logs` folder which is located at the AM2RLauncher's data folder (see bel
 - On Windows, it's stored in the same folder as the executable as `AM2RLauncher.exe.Config`.  
 - On Linux, it's stored in `XDG_CONFIG_HOME/AM2RLauncher/config.xml`. If `XDG_CONFIG_HOME` is not set, it will fall back to `~/.config`.  
 - On Mac, it's stored in `~/Library/Preferences/AM2RLauncher/config.xml`.  
+
 It's not possible to change where the AM2RLauncher stores its config file.
 
 ## Where does the AM2RLauncher store its data?
