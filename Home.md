@@ -15,3 +15,6 @@ See [[Mods]]
 
 **Where can I find frequently asked questions?**  
 See [[FAQ]]
+
+**How can I contribute?**
+See [[Conribute]]
