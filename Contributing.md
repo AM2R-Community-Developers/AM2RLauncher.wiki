@@ -1,7 +1,7 @@
 ## How do I compile AM2RLauncher from source?
 Have the following dependencies installed:  
 - Windows: .NET Framework 4.8 SDK
-- Linux/Mac: .NET Core 5.0 SDK or later
+- Linux/Mac: .NET Core 6.0 SDK or later
 
 After that:
 - Windows: Open the solution with at least Visual Studio 2019 or use the `buildall.bat` file
