@@ -17,4 +17,4 @@ See [[Mods]]
 See [[FAQ]]
 
 **How can I contribute?**  
-See [[Contribute]]
+See [[Contributing]]
