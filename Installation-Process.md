@@ -64,7 +64,7 @@ On Arch Linux based distributions you can install the above listed dependencies 
 
 #### Fedora
 On Fedora based distributions you can install the above listed dependencies by running this command:  
-`sudo dnf install dotnet-runtime-6.0 libappindicator-gtk3 xdelta mesa-libGL.i686 pulseaudio-libs.1686 openal-soft.i686 java-latest-openjdk`
+`sudo dnf install dotnet-runtime-6.0 libappindicator-gtk3 xdelta mesa-libGL.i686 pulseaudio-libs.i686 openal-soft.i686 java-latest-openjdk`
 
 ### Installation of AM2R (distro independent)
 1. Download the latest Linux release from the [release page](https://github.com/AM2R-Community-Developers/AM2RLauncher/releases). It's named `AM2RLauncher_X.X.X_lin.zip` with `X.X.X` being the version. 
